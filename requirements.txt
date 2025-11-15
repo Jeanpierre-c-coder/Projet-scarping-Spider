@@ -1,0 +1,5 @@
+Scrapy>=2.11.0
+scrapy-user-agents>=0.1.1
+fake-useragent>=1.1.0
+pymongo>=4.0.0
+scrapy-rotating-proxies>=0.3
